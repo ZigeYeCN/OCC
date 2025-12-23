@@ -4,7 +4,7 @@ A repository for OCC project.
 
 ## Overview
 
-This repository contains the OCC project.
+Documentation and details about the OCC project will be added here.
 
 ## Getting Started
 
